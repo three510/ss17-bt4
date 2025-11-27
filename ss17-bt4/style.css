@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#theme{
+    display: flex;
+    gap: 10px;
+}
+#theme div{
+    width: 100px;
+    height: 100px;
+    border: 3px solid black;
+}
+#theme1{
+    background-color: rgb(251, 251, 4);
+}
+#theme2{
+    background-color:rgb(44, 174, 44);
+}
+#theme3{
+    background-color: gray;
+}
